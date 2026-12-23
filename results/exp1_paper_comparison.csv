@@ -1,6 +1,6 @@
 L,n,x,simulated_cdf,asymptotic_cdf,paper_figure_cdf,verdict
-1,100,0.01,0.482,0.5,0.48,reproduced
-1,100,0.02,0.761,0.75,0.75,reproduced
-1,100,0.04,0.947,0.9375,0.93,reproduced
-2,4000,0.0005,0.414,0.403426,0.4,reproduced
-2,4000,0.001,0.782,0.764213,0.78,reproduced
+1,100,0.01,0.482,0.5,0.486,reproduced
+1,100,0.02,0.761,0.75,0.739,reproduced
+1,100,0.04,0.947,0.9375,0.929,reproduced
+2,4000,0.0005,0.414,0.403426,0.415,reproduced
+2,4000,0.001,0.782,0.764213,0.751,reproduced

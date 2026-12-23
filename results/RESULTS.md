@@ -6,9 +6,9 @@ efficiency based on information theory", arXiv:2208.11976v1, 2022
 
 All numbers below come from the tables saved in this directory. Verdicts:
 *reproduced* = within 10 % of the paper's value with the same sign (or within the
-rounding of a value close to zero); *not reproduced* = opposite sign or more than
+precision of the paper's number, one pixel for values measured on a figure); *not reproduced* = opposite sign or more than
 50 % away; *partially reproduced* = anything in between. Values "read in Figure k"
-are approximate readings of a plotted curve.
+are measured on the image of the figure in the paper, to about one pixel.
 
 ## Monte Carlo comparison of simulated and asymptotic gamma distributions of the market information under market efficiency
 
@@ -19,13 +19,13 @@ n = 100) and (L = 2, n = 4000), compared with Gamma(2^(L-1), 1/(n ln 2))
 
 | L, n | Quantity | Replication | Paper | Verdict |
 |---|---|---|---|---|
-| 1, 100 | simulated CDF at 0.01 | 0.482 | 0.48 (Figure 2) | reproduced |
-| 1, 100 | simulated CDF at 0.02 | 0.761 | 0.75 (Figure 2) | reproduced |
-| 1, 100 | simulated CDF at 0.04 | 0.947 | 0.93 (Figure 2) | reproduced |
-| 1, 100 | gamma density at its mode (0) | 69.3 | about 69 (Figure 2 reads 70) | reproduced |
+| 1, 100 | simulated CDF at 0.01 | 0.482 | 0.486 (Figure 2) | reproduced |
+| 1, 100 | simulated CDF at 0.02 | 0.761 | 0.739 (Figure 2) | reproduced |
+| 1, 100 | simulated CDF at 0.04 | 0.947 | 0.929 (Figure 2) | reproduced |
+| 1, 100 | gamma density at its mode (0) | 69.3 | about 69 (Figure 2) | reproduced |
 | 1, 100 | simulated mean | 0.01398 | 0.0144 = 1/(n ln 2) | reproduced |
-| 2, 4000 | simulated CDF at 0.0005 | 0.414 | 0.40 (Figure 3) | reproduced |
-| 2, 4000 | simulated CDF at 0.001 | 0.782 | 0.78 (Figure 3) | reproduced |
+| 2, 4000 | simulated CDF at 0.0005 | 0.414 | 0.415 (Figure 3) | reproduced |
+| 2, 4000 | simulated CDF at 0.001 | 0.782 | 0.751 (Figure 3) | reproduced |
 | 2, 4000 | gamma density at its mode | 1020 | about 1,000 (Figure 3) | reproduced |
 | 2, 4000 | simulated mean | 0.000707 | 0.00072 = 2/(n ln 2) | reproduced |
 
@@ -52,20 +52,21 @@ counterpart of the paper's figure; "median" is over 100 independent repetitions.
 Files: `exp2_metrics.csv`, `exp2_paper_comparison.csv`, `exp2_thresholds.csv`,
 `exp2_figure4.png`.
 
-| n | D, single run | D, median | D read in Figure 4 | Verdict (single run) | Verdict (median) |
-|---|---|---|---|---|---|
-| 10 | 0.1405 | 0.1435 | 0.099 | partially reproduced | partially reproduced |
-| 20 | 0.1042 | 0.0928 | 0.084 | partially reproduced | partially reproduced |
-| 50 | 0.0582 | 0.0539 | 0.070 | partially reproduced | partially reproduced |
-| 80 | 0.0489 | 0.0445 | 0.054 | reproduced | partially reproduced |
-| 100 | 0.0491 | 0.0391 | 0.041 | partially reproduced | reproduced |
-| 150 | 0.0331 | 0.0343 | 0.035 | reproduced | reproduced |
-| 200 | 0.0399 | 0.0335 | 0.030 | partially reproduced | partially reproduced |
-| 300 | 0.0268 | 0.0283 | 0.026 | reproduced | reproduced |
-| 400 | 0.0356 | 0.0293 | 0.025 | partially reproduced | partially reproduced |
-| 600 | 0.0395 | 0.0281 | 0.027 | partially reproduced | reproduced |
-| 800 | 0.0285 | 0.0282 | 0.027 | reproduced | reproduced |
-| 1000 | 0.0212 | 0.0266 | 0.025 | partially reproduced | reproduced |
+| n | D, single run | D, median | 95 % of runs | D read in Figure 4 | Verdict (single run) | Verdict (median) |
+|---|---|---|---|---|---|---|
+| 10 | 0.1405 | 0.1435 | - | not plotted | - | - |
+| 20 | 0.1042 | 0.0928 | 0.070 to 0.111 | 0.099 | reproduced | reproduced |
+| 40 | 0.0675 | 0.0630 | 0.050 to 0.089 | 0.085 | partially reproduced | partially reproduced |
+| 60 | 0.0413 | 0.0503 | 0.038 to 0.067 | 0.070 | partially reproduced | partially reproduced |
+| 80 | 0.0438 | 0.0438 | 0.031 to 0.063 | 0.054 | partially reproduced | partially reproduced |
+| 100 | 0.0339 | 0.0405 | 0.030 to 0.055 | 0.042 | partially reproduced | reproduced |
+| 150 | 0.0376 | 0.0346 | 0.025 to 0.059 | 0.035 | reproduced | reproduced |
+| 200 | 0.0415 | 0.0336 | 0.022 to 0.056 | 0.030 | partially reproduced | partially reproduced |
+| 300 | 0.0268 | 0.0320 | 0.019 to 0.049 | 0.026 | reproduced | partially reproduced |
+| 400 | 0.0386 | 0.0293 | 0.019 to 0.053 | 0.025 | not reproduced | partially reproduced |
+| 600 | 0.0278 | 0.0283 | 0.018 to 0.045 | 0.027 | reproduced | reproduced |
+| 800 | 0.0233 | 0.0273 | 0.015 to 0.047 | 0.027 | partially reproduced | reproduced |
+| 1000 | 0.0304 | 0.0268 | 0.016 to 0.041 | 0.025 | partially reproduced | reproduced |
 
 D falls with n and then stays at the Monte Carlo noise level, as in Figure 4.
 
@@ -74,14 +75,15 @@ gamma law is no longer rejected:
 
 | p-value | exact critical D | line drawn in Figure 4 | Verdict (line) | p-value of the drawn line | from n, single run | from n, median D | from n, drawn line |
 |---|---|---|---|---|---|---|---|
-| 5 % | 0.0428 | 0.038 | partially reproduced | 0.109 | 150 | 100 | 150 |
-| 1 % | 0.0513 | 0.044 | partially reproduced | 0.040 | 60 | 60 | 100 |
-| 0.1 % | 0.0615 | 0.049 | partially reproduced | 0.016 | 50 | 50 | 60 |
+| 5 % | 0.0428 | 0.038 | partially reproduced | 0.109 | 100 | 100 | 150 |
+| 1 % | 0.0513 | 0.043 | partially reproduced | 0.048 | 60 | 60 | 100 |
+| 0.1 % | 0.0615 | 0.049 | partially reproduced | 0.016 | 60 | 60 | 80 |
 
 The paper states that the asymptotic distribution is valid for n of about 100 or
-more. At the 5 % level this is reproduced by the median distance (n = 100) and
-partially reproduced by the single run (n = 150). At n = 100 the law is rejected
-at 5 % in 35 % of the repetitions, and at n = 1000 in 7 %.
+more. With the exact 5 % critical distance this is reproduced by the single run
+and by the median distance (both from n = 100); against the line drawn in
+Figure 4 the single run passes from n = 150. At n = 100 the law is rejected at
+5 % in 35 % of the repetitions, and at n = 1000 in 2 %.
 
 ## Numerical evaluation of the asymptotic error bound of the binomial characteristic-function approximation
 
@@ -90,20 +92,20 @@ q = 2, ..., 5 (Figure 1), for n_j from 50 to 1000. Files: `exp3_metrics.csv`,
 `exp3_paper_comparison.csv`, `exp3_validation.csv`, `exp3_figure1.png`,
 `exp3_exact_vs_bound.png`.
 
-Each cell is "replication / value read in Figure 1 (verdict)"; R = reproduced,
-P = partially reproduced, N = not reproduced.
+Each cell is "replication / value read in Figure 1 (verdict)"; R = reproduced.
+One pixel of the image of Figure 1 is 0.0023, and a difference within it counts
+as agreement.
 
 | n_j | q = 2 | q = 3 | q = 4 | q = 5 |
 |---|---|---|---|---|
-| 200 | 0.0137 / 0.02 (P) | 0.0757 / 0.07 (R) | 0.270 / 0.26 (R) | 0.731 / 0.72 (R) |
-| 400 | 0.0041 / 0.01 (N) | 0.0212 / 0.02 (R) | 0.074 / 0.07 (R) | 0.196 / 0.19 (R) |
-| 600 | 0.0020 / 0.00 (R) | 0.0101 / 0.01 (R) | 0.034 / 0.03 (R) | 0.091 / 0.09 (R) |
-| 800 | 0.0012 / 0.00 (R) | 0.0060 / 0.00 (N) | 0.020 / 0.01 (N) | 0.052 / 0.05 (R) |
-| 1000 | 0.0008 / 0.00 (R) | 0.0040 / 0.00 (R) | 0.013 / 0.01 (R) | 0.034 / 0.03 (R) |
+| 200 | 0.0137 / 0.013 (R) | 0.0757 / 0.075 (R) | 0.2699 / 0.271 (R) | 0.7306 / 0.732 (R) |
+| 400 | 0.0041 / 0.005 (R) | 0.0212 / 0.020 (R) | 0.0736 / 0.072 (R) | 0.1958 / 0.193 (R) |
+| 600 | 0.0020 / 0.003 (R) | 0.0101 / 0.010 (R) | 0.0344 / 0.035 (R) | 0.0906 / 0.089 (R) |
+| 800 | 0.0012 / 0.000 (R) | 0.0060 / 0.006 (R) | 0.0201 / 0.020 (R) | 0.0525 / 0.052 (R) |
+| 1000 | 0.0008 / 0.000 (R) | 0.0040 / 0.005 (R) | 0.0132 / 0.013 (R) | 0.0343 / 0.034 (R) |
 
-16 cells are reproduced, 1 partially and 3 not. The ordering q = 2 < 3 < 4 < 5
-holds at every n_j up to 1000, and the fitted decay exponents equal
--2 + 1/(2q) (-1.75 for q = 2).
+All 20 cells are reproduced. The ordering q = 2 < 3 < 4 < 5 holds at every n_j
+up to 1000, and the fitted decay exponents equal -2 + 1/(2q) (-1.75 for q = 2).
 
 Added validation (not in the paper): the exact remainder |R|, obtained by summing
 over the binomial distribution, is below the bound at all 951 values of n_j for
@@ -119,15 +121,14 @@ any (I, n, L). Files: `exp4_metrics.csv`, `exp4_paper_comparison.csv`,
 | n | p = 5 % | read in Figure 5 | p = 1 % | read in Figure 5 | p = 0.1 % | read in Figure 5 |
 |---|---|---|---|---|---|---|
 | 100 | 0.0432 | - | 0.0664 | - | 0.0997 | - |
-| 200 | 0.0216 | 0.020 (R) | 0.0332 | 0.034 (R) | 0.0498 | 0.052 (R) |
-| 400 | 0.0108 | 0.010 (R) | 0.0166 | 0.016 (R) | 0.0249 | 0.025 (R) |
-| 600 | 0.0072 | 0.007 (R) | 0.0111 | 0.011 (R) | 0.0166 | 0.016 (R) |
-| 800 | 0.0054 | 0.005 (R) | 0.0083 | 0.009 (R) | 0.0125 | 0.012 (R) |
-| 1000 | 0.0043 | 0.006 (P) | 0.0066 | 0.007 (R) | 0.0100 | 0.010 (R) |
+| 200 | 0.0216 | 0.0217 (R) | 0.0332 | 0.0331 (R) | 0.0498 | 0.0495 (R) |
+| 400 | 0.0108 | 0.0106 (R) | 0.0166 | 0.0164 (R) | 0.0249 | 0.0246 (R) |
+| 600 | 0.0072 | 0.0070 (R) | 0.0111 | 0.0109 (R) | 0.0166 | 0.0165 (R) |
+| 800 | 0.0054 | 0.0051 (R) | 0.0083 | 0.0082 (R) | 0.0125 | 0.0123 (R) |
+| 1000 | 0.0043 | 0.0043 (R) | 0.0066 | 0.0065 (R) | 0.0100 | 0.0098 (R) |
 
-R = reproduced, P = partially reproduced. The one partial cell is a reading that
-exceeds the reading of the same curve at n = 800, although the curve decreases as
-1/n. The 1/n decrease and the order of the three curves are reproduced.
+R = reproduced. All 15 readings are reproduced (largest relative difference
+5.9 %), as are the 1/n decrease and the order of the three curves.
 
 ## Rolling-window test of weak-form efficiency on CAC 40, Russell 2000, Perficient and BTC/USD (2021)
 
@@ -178,30 +179,27 @@ X:BTCUSD closes.
 
 **Simulations (Figures 2 to 4).**
 - The paper does not specify the generator, seed or histogram bins. Trajectories
-  are i.i.d. Bernoulli(0.5) symbols (seed 2208), with 40 bins for the densities.
+  are i.i.d. Bernoulli(0.5) symbols (seed 2208), with 200 bins up to the plot limit for the densities.
 - n counts (prefix, suffix) windows, so each trajectory has n + L symbols. Prefix
   probabilities are estimated from the trajectory.
-- The grid of n for the KS distance is taken from Figure 4. The median and
-  rejection frequencies over 100 repetitions are an addition.
+- The grid of n for the KS distance is that of the points of Figure 4 (20 to
+  1000), with n = 10 added. The median, the range of D and the rejection
+  frequencies over 100 repetitions are additions.
 - The lines of Figure 4 are labelled 5 %, 1 % and 0.1 % but lie below the exact
   critical distances of a KS test with 1,000 draws; their p-values are 0.109,
-  0.040 and 0.016. The exact distances are used here.
-- At n = 10 and n = 20 the distance is above the one read in Figure 4, also in the
-  median over repetitions. Using n - 1 pairs, the true prefix probabilities or a
-  one-sided KS statistic does not reproduce the reading at n = 10. The cause was
-  not identified.
+  0.048 and 0.016. The exact distances are used here.
+- At n = 40, 60 and 80 the median distance (0.063, 0.050, 0.044) is below the one
+  read in Figure 4 (0.085, 0.070, 0.054), and at n = 60 the reading is outside the
+  range of 95 % of the runs. Using n - 1 pairs, the true prefix probabilities or a
+  one-sided KS statistic does not reproduce these readings. The cause was not
+  identified.
+- The single run at n = 400 (0.039) is more than 50 % above the reading
+  of 0.025. This is the variation between simulations: the median over 100
+  repetitions is 0.029 and the reading lies within the range of 95 % of them.
 
 **Error bound (Figure 1).**
 - The paper does not specify where the n_j grid starts; it starts at 50.
 - The exact remainder is an added check.
-- Three cells are not reproduced; they differ from the readings by about 0.01 or
-  less. For q = 3 and q = 4 no constant multiple of the equation (10) curve,
-  decaying as n_j^(-2+1/(2q)), rounds to all five readings of that curve (two
-  decimals), so these readings are less precise than their last digit. For q = 2
-  the reading at n_j = 400 would need a constant at least 1.22 times larger,
-  while the readings for q = 5 allow only 0.98 to 0.99 times the computed one, so
-  a common scale error is excluded. The cause of the q = 2 difference was not
-  identified; the limited precision of the reading is a likely one.
 
 **Critical values (Figure 5).** The n grid starts at 50; the paper does not
 specify it.
@@ -211,6 +209,9 @@ specify it.
   Yahoo Finance source of the QuantX Dataloader, because the Massive index symbols
   were not accessible (`NOT_AUTHORIZED`). Perficient and BTC/USD come from its
   Massive source. The IWM and Yahoo Finance BTC-USD series are comparisons only.
+- BTC/USD is rejected on 1.89 % of the dates at 95 % with the X:BTCUSD closes,
+  more than 50 % below the paper's 4.2 %. The cause is the price source: the same
+  code and window give 4.15 % on the Yahoo Finance BTC-USD closes.
 - Stock and ETF bars are split- and dividend-adjusted; the paper does not say
   which closes it uses.
 - The main window holds 100 returns, as in section 4 ("the last n observed daily
@@ -221,5 +222,12 @@ specify it.
 
 ## Not reproduced
 
-Nothing to report: Figures 1 to 6 and the rejection shares of section 4 are all
-computed above, with their verdicts.
+- Section 4 suggests that the difference between the CAC 40 and the Russell 2000
+  may be due to the construction of the indices, in particular their number of
+  constituents, and that mixing many stocks in an index makes the arbitrage
+  opportunities of its constituents disappear. The rejection shares behind this
+  remark are computed above, but the explanation itself is not tested: two
+  indices and one constituent do not isolate the effect of the number of stocks.
+
+Figures 1 to 6 and the rejection shares of section 4 are all computed above, with
+their verdicts.

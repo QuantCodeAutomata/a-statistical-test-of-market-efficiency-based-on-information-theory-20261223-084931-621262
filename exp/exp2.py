@@ -35,8 +35,9 @@ def ks_across_sample_sizes(
         seed: seed of the reference run and of the repetitions.
 
     Returns:
-        One row per n with the reference D and p-value, the median D over the
-        repetitions and the share of repetitions rejected at each p-value level.
+        One row per n with the reference D and p-value, the median and the 2.5 % and
+        97.5 % quantiles of D over the repetitions, and the share of repetitions
+        rejected at each p-value level.
     """
     critical = ks_critical_values(config.EXP2_P_VALUES, n_trajectories)
     reference_rng = np.random.default_rng(seed)
@@ -60,6 +61,8 @@ def ks_across_sample_sizes(
             "ks_statistic": statistic,
             "ks_p_value": pvalue,
             "median_ks_statistic": float(np.median(repetitions[:, j])),
+            "ks_statistic_q2.5": float(np.quantile(repetitions[:, j], 0.025)),
+            "ks_statistic_q97.5": float(np.quantile(repetitions[:, j], 0.975)),
         }
         for level, threshold in zip(config.EXP2_P_VALUES, critical):
             row[f"rejection_frequency_{level_label(level)}"] = float(
@@ -102,7 +105,14 @@ def paper_comparison(table: pd.DataFrame) -> pd.DataFrame:
     """Median and reference distances next to the values read on Figure 4."""
     merged = pd.DataFrame(
         {"n": config.EXP2_PAPER_SAMPLE_SIZES, "paper_figure_ks": config.EXP2_PAPER_KS}
-    ).merge(table[["n", "ks_statistic", "median_ks_statistic"]], on="n", how="inner")
+    ).merge(
+        table[["n", "ks_statistic", "median_ks_statistic", "ks_statistic_q2.5", "ks_statistic_q97.5"]],
+        on="n",
+        how="inner",
+    )
+    merged["paper_within_95pct_of_runs"] = merged["paper_figure_ks"].between(
+        merged["ks_statistic_q2.5"], merged["ks_statistic_q97.5"]
+    )
     merged["verdict_reference"] = [
         verdict(v, p) for v, p in zip(merged["ks_statistic"], merged["paper_figure_ks"])
     ]

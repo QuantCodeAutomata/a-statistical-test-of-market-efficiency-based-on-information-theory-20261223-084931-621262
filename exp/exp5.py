@@ -112,7 +112,7 @@ def paper_comparison(metrics: pd.DataFrame) -> pd.DataFrame:
                     "confidence_pct": float(label),
                     "rejection_pct": value,
                     "paper_rejection_pct": paper,
-                    "verdict": verdict(value, paper, decimals=1),
+                    "verdict": verdict(value, paper, config.EXP5_PAPER_RESOLUTION),
                 }
             )
     return pd.DataFrame(rows)

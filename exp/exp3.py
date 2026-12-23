@@ -50,7 +50,7 @@ def validation_table(n_grid: np.ndarray, curves: dict[int, np.ndarray], exact: n
 
 
 def paper_comparison(curves: dict[int, np.ndarray], n_grid: np.ndarray) -> pd.DataFrame:
-    """Bounds at the reported n_j next to the values read on Figure 1 (two decimals)."""
+    """Bounds at the reported n_j next to the values measured on Figure 1."""
     readings = dict(
         zip(
             config.EXP3_Q_VALUES,
@@ -72,7 +72,7 @@ def paper_comparison(curves: dict[int, np.ndarray], n_grid: np.ndarray) -> pd.Da
                     "n_j": n,
                     "bound": value,
                     "paper_figure_bound": paper,
-                    "verdict": verdict(value, paper, decimals=2),
+                    "verdict": verdict(value, paper, config.EXP3_FIGURE_RESOLUTION),
                 }
             )
     return pd.DataFrame(rows)

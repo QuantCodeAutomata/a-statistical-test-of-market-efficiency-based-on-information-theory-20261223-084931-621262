@@ -1,13 +1,13 @@
-n,paper_figure_ks,ks_statistic,median_ks_statistic,verdict_reference,verdict_median
-10,0.099,0.140481,0.143481,partially reproduced,partially reproduced
-20,0.084,0.104189,0.0928414,partially reproduced,partially reproduced
-50,0.07,0.0582218,0.0539384,partially reproduced,partially reproduced
-80,0.054,0.0489162,0.0445135,reproduced,partially reproduced
-100,0.041,0.0490991,0.0390991,partially reproduced,reproduced
-150,0.035,0.0331158,0.0342743,reproduced,reproduced
-200,0.03,0.0398871,0.0334606,partially reproduced,partially reproduced
-300,0.026,0.0268411,0.0282677,reproduced,reproduced
-400,0.025,0.0355958,0.0292619,partially reproduced,partially reproduced
-600,0.027,0.0395334,0.0280543,partially reproduced,reproduced
-800,0.027,0.0285097,0.0282257,reproduced,reproduced
-1000,0.025,0.0211952,0.0265829,partially reproduced,reproduced
+n,paper_figure_ks,ks_statistic,median_ks_statistic,ks_statistic_q2.5,ks_statistic_q97.5,paper_within_95pct_of_runs,verdict_reference,verdict_median
+20,0.099,0.104189,0.0928414,0.0704242,0.110714,True,reproduced,reproduced
+40,0.085,0.0675432,0.0629925,0.0497768,0.0888361,True,partially reproduced,partially reproduced
+60,0.07,0.0412587,0.0502948,0.0378265,0.0667743,False,partially reproduced,partially reproduced
+80,0.054,0.0438318,0.0438292,0.0306412,0.0629875,True,partially reproduced,partially reproduced
+100,0.042,0.0339034,0.040456,0.0299963,0.0553535,True,partially reproduced,reproduced
+150,0.035,0.0375873,0.0346397,0.0246894,0.0588295,True,reproduced,reproduced
+200,0.03,0.0414897,0.0336462,0.0221693,0.0557808,True,partially reproduced,partially reproduced
+300,0.026,0.026752,0.0319816,0.0192602,0.0491862,True,reproduced,partially reproduced
+400,0.025,0.0385818,0.0293394,0.019398,0.0528116,True,not reproduced,partially reproduced
+600,0.027,0.027778,0.0282893,0.0181246,0.0446406,True,reproduced,reproduced
+800,0.027,0.0232943,0.0273297,0.0151683,0.0466655,True,partially reproduced,reproduced
+1000,0.025,0.0303869,0.0268359,0.0164411,0.0412499,True,partially reproduced,reproduced

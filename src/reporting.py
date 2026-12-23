@@ -5,22 +5,22 @@ from pathlib import Path
 import pandas as pd
 
 
-def verdict(value: float, paper: float, decimals: int | None = None) -> str:
+def verdict(value: float, paper: float, resolution: float | None = None) -> str:
     """Classify the agreement of a value with the paper's value.
 
     Args:
         value: replicated value.
         paper: value reported or read in the paper.
-        decimals: number of decimals of the paper's number; a difference within its
-            rounding counts as agreement. Used for values close to zero.
+        resolution: precision of the paper's number, such as one pixel of a figure; a
+            difference within it counts as agreement. Used for values close to zero.
 
     Returns:
-        "reproduced" (within the rounding, or within 10% with the same sign),
+        "reproduced" (within the resolution, or within 10% with the same sign),
         "not reproduced" (opposite sign or more than 50% away) or
         "partially reproduced".
     """
     difference = abs(value - paper)
-    if decimals is not None and difference <= 0.5 * 10.0**-decimals:
+    if resolution is not None and difference <= resolution:
         return "reproduced"
     if value * paper < 0 or difference > 0.5 * abs(paper):
         return "not reproduced"

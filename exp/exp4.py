@@ -28,7 +28,7 @@ def critical_value_table(n_values: tuple[int, ...]) -> pd.DataFrame:
 
 
 def paper_comparison() -> pd.DataFrame:
-    """Computed critical values next to the values read on Figure 5 (three decimals)."""
+    """Computed critical values next to the values measured on Figure 5."""
     readings = (config.EXP4_PAPER_CRIT_5, config.EXP4_PAPER_CRIT_1, config.EXP4_PAPER_CRIT_01)
     rows = []
     for alpha, paper_values in zip(config.EXP4_ALPHAS, readings):
@@ -41,7 +41,7 @@ def paper_comparison() -> pd.DataFrame:
                     "critical_value": value,
                     "paper_figure_value": paper,
                     "relative_difference": value / paper - 1,
-                    "verdict": verdict(value, paper, decimals=3),
+                    "verdict": verdict(value, paper, config.EXP4_FIGURE_RESOLUTION),
                 }
             )
     return pd.DataFrame(rows)

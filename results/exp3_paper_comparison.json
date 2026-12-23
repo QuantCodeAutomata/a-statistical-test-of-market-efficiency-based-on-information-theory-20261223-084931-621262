@@ -3,21 +3,21 @@
     "q":2,
     "n_j":200,
     "bound":0.01373462,
-    "paper_figure_bound":0.02,
-    "verdict":"partially reproduced"
+    "paper_figure_bound":0.013,
+    "verdict":"reproduced"
   },
   {
     "q":2,
     "n_j":400,
     "bound":0.00408333,
-    "paper_figure_bound":0.01,
-    "verdict":"not reproduced"
+    "paper_figure_bound":0.005,
+    "verdict":"reproduced"
   },
   {
     "q":2,
     "n_j":600,
     "bound":0.00200842,
-    "paper_figure_bound":0.0,
+    "paper_figure_bound":0.003,
     "verdict":"reproduced"
   },
   {
@@ -38,7 +38,7 @@
     "q":3,
     "n_j":200,
     "bound":0.0757102,
-    "paper_figure_bound":0.07,
+    "paper_figure_bound":0.075,
     "verdict":"reproduced"
   },
   {
@@ -59,84 +59,84 @@
     "q":3,
     "n_j":800,
     "bound":0.0059618,
-    "paper_figure_bound":0.0,
-    "verdict":"not reproduced"
+    "paper_figure_bound":0.006,
+    "verdict":"reproduced"
   },
   {
     "q":3,
     "n_j":1000,
     "bound":0.00396013,
-    "paper_figure_bound":0.0,
+    "paper_figure_bound":0.005,
     "verdict":"reproduced"
   },
   {
     "q":4,
     "n_j":200,
     "bound":0.26988376,
-    "paper_figure_bound":0.26,
+    "paper_figure_bound":0.271,
     "verdict":"reproduced"
   },
   {
     "q":4,
     "n_j":400,
     "bound":0.07357758,
-    "paper_figure_bound":0.07,
+    "paper_figure_bound":0.072,
     "verdict":"reproduced"
   },
   {
     "q":4,
     "n_j":600,
     "bound":0.03440126,
-    "paper_figure_bound":0.03,
+    "paper_figure_bound":0.035,
     "verdict":"reproduced"
   },
   {
     "q":4,
     "n_j":800,
     "bound":0.02005923,
-    "paper_figure_bound":0.01,
-    "verdict":"not reproduced"
+    "paper_figure_bound":0.02,
+    "verdict":"reproduced"
   },
   {
     "q":4,
     "n_j":1000,
     "bound":0.01320104,
-    "paper_figure_bound":0.01,
+    "paper_figure_bound":0.013,
     "verdict":"reproduced"
   },
   {
     "q":5,
     "n_j":200,
     "bound":0.73059397,
-    "paper_figure_bound":0.72,
+    "paper_figure_bound":0.732,
     "verdict":"reproduced"
   },
   {
     "q":5,
     "n_j":400,
     "bound":0.19575781,
-    "paper_figure_bound":0.19,
+    "paper_figure_bound":0.193,
     "verdict":"reproduced"
   },
   {
     "q":5,
     "n_j":600,
     "bound":0.09060365,
-    "paper_figure_bound":0.09,
+    "paper_figure_bound":0.089,
     "verdict":"reproduced"
   },
   {
     "q":5,
     "n_j":800,
     "bound":0.05245201,
-    "paper_figure_bound":0.05,
+    "paper_figure_bound":0.052,
     "verdict":"reproduced"
   },
   {
     "q":5,
     "n_j":1000,
     "bound":0.03432678,
-    "paper_figure_bound":0.03,
+    "paper_figure_bound":0.034,
     "verdict":"reproduced"
   }
 ]
