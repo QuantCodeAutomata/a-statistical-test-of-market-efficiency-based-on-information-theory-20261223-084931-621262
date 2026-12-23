@@ -194,10 +194,14 @@ X:BTCUSD closes.
 **Error bound (Figure 1).**
 - The paper does not specify where the n_j grid starts; it starts at 50.
 - The exact remainder is an added check.
-- The three cells that are not reproduced differ from the readings by about
-  0.01 or less, the resolution of those readings. The reading for q = 4 at n_j = 800 is
-  also incompatible with the reading at n_j = 400 under the decay n_j^(-1.875) of
-  equation (10). The cause was not identified.
+- Three cells are not reproduced; they differ from the readings by about 0.01 or
+  less. For q = 3 and q = 4 no constant multiple of the equation (10) curve,
+  decaying as n_j^(-2+1/(2q)), rounds to all five readings of that curve (two
+  decimals), so these readings are less precise than their last digit. For q = 2
+  the reading at n_j = 400 would need a constant at least 1.22 times larger,
+  while the readings for q = 5 allow only 0.98 to 0.99 times the computed one, so
+  a common scale error is excluded. The cause of the q = 2 difference was not
+  identified; the limited precision of the reading is a likely one.
 
 **Critical values (Figure 5).** The n grid starts at 50; the paper does not
 specify it.
