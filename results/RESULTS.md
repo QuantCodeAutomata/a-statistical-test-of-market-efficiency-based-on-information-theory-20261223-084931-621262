@@ -73,7 +73,7 @@ D falls with n and then stays at the Monte Carlo noise level, as in Figure 4.
 Critical distances for 1,000 draws and the first grid value of n from which the
 gamma law is no longer rejected:
 
-| p-value | exact critical D | line drawn in Figure 4 | Verdict (line) | p-value of the drawn line | from n, single run | from n, median D | from n, drawn line |
+| p-value | exact critical D | line drawn in Figure 4 | Verdict (line) | p-value of the drawn line | from n, single run | from n, median D | from n, median D, drawn line |
 |---|---|---|---|---|---|---|---|
 | 5 % | 0.0428 | 0.038 | partially reproduced | 0.109 | 100 | 100 | 150 |
 | 1 % | 0.0513 | 0.043 | partially reproduced | 0.048 | 60 | 60 | 100 |
@@ -81,9 +81,10 @@ gamma law is no longer rejected:
 
 The paper states that the asymptotic distribution is valid for n of about 100 or
 more. With the exact 5 % critical distance this is reproduced by the single run
-and by the median distance (both from n = 100); against the line drawn in
-Figure 4 the single run passes from n = 150. At n = 100 the law is rejected at
-5 % in 35 % of the repetitions, and at n = 1000 in 2 %.
+and by the median distance (both from n = 100). Against the 5 % line drawn in
+Figure 4 the median distance passes from n = 150, while the single run is still
+above that line at n = 200 and n = 400. At n = 100 the law is rejected at 5 % in
+35 % of the repetitions, and at n = 1000 in 2 %.
 
 ## Numerical evaluation of the asymptotic error bound of the binomial characteristic-function approximation
 
@@ -211,7 +212,8 @@ specify it.
   Massive source. The IWM and Yahoo Finance BTC-USD series are comparisons only.
 - BTC/USD is rejected on 1.89 % of the dates at 95 % with the X:BTCUSD closes,
   more than 50 % below the paper's 4.2 %. The cause is the price source: the same
-  code and window give 4.15 % on the Yahoo Finance BTC-USD closes.
+  code and window give 4.15 % on the Yahoo Finance BTC-USD closes. Of the 265
+  dates, 11 are rejected with these closes and 5 with X:BTCUSD.
 - Stock and ETF bars are split- and dividend-adjusted; the paper does not say
   which closes it uses.
 - The main window holds 100 returns, as in section 4 ("the last n observed daily
