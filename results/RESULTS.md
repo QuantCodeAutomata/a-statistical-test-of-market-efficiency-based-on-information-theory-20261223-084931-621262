@@ -191,9 +191,10 @@ X:BTCUSD closes.
   0.048 and 0.016. The exact distances are used here.
 - At n = 40, 60 and 80 the median distance (0.063, 0.050, 0.044) is below the one
   read in Figure 4 (0.085, 0.070, 0.054), and at n = 60 the reading is outside the
-  range of 95 % of the runs. Using n - 1 pairs, the true prefix probabilities or a
-  one-sided KS statistic does not reproduce these readings. The cause was not
-  identified.
+  range of 95 % of the runs. Other conventions did not give a match: n - 1 pairs
+  or the true prefix probabilities (checked at n = 10, where both move D upward)
+  and a one-sided KS statistic (checked at n = 10 and 20). They were not checked
+  at n = 40 to 80. The cause was not identified.
 - The single run at n = 400 (0.039) is more than 50 % above the reading
   of 0.025. This is the variation between simulations: the median over 100
   repetitions is 0.029 and the reading lies within the range of 95 % of them.
