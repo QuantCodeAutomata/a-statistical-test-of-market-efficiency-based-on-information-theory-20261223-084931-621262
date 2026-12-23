@@ -1,0 +1,98 @@
+[
+  {
+    "n":10,
+    "paper_figure_ks":0.099,
+    "ks_statistic":0.14048085,
+    "median_ks_statistic":0.14348085,
+    "verdict_reference":"partially reproduced",
+    "verdict_median":"partially reproduced"
+  },
+  {
+    "n":20,
+    "paper_figure_ks":0.084,
+    "ks_statistic":0.10418864,
+    "median_ks_statistic":0.09284144,
+    "verdict_reference":"partially reproduced",
+    "verdict_median":"partially reproduced"
+  },
+  {
+    "n":50,
+    "paper_figure_ks":0.07,
+    "ks_statistic":0.05822185,
+    "median_ks_statistic":0.05393839,
+    "verdict_reference":"partially reproduced",
+    "verdict_median":"partially reproduced"
+  },
+  {
+    "n":80,
+    "paper_figure_ks":0.054,
+    "ks_statistic":0.04891617,
+    "median_ks_statistic":0.04451351,
+    "verdict_reference":"reproduced",
+    "verdict_median":"partially reproduced"
+  },
+  {
+    "n":100,
+    "paper_figure_ks":0.041,
+    "ks_statistic":0.04909907,
+    "median_ks_statistic":0.03909907,
+    "verdict_reference":"partially reproduced",
+    "verdict_median":"reproduced"
+  },
+  {
+    "n":150,
+    "paper_figure_ks":0.035,
+    "ks_statistic":0.03311578,
+    "median_ks_statistic":0.03427431,
+    "verdict_reference":"reproduced",
+    "verdict_median":"reproduced"
+  },
+  {
+    "n":200,
+    "paper_figure_ks":0.03,
+    "ks_statistic":0.03988709,
+    "median_ks_statistic":0.03346065,
+    "verdict_reference":"partially reproduced",
+    "verdict_median":"partially reproduced"
+  },
+  {
+    "n":300,
+    "paper_figure_ks":0.026,
+    "ks_statistic":0.02684106,
+    "median_ks_statistic":0.02826775,
+    "verdict_reference":"reproduced",
+    "verdict_median":"reproduced"
+  },
+  {
+    "n":400,
+    "paper_figure_ks":0.025,
+    "ks_statistic":0.03559581,
+    "median_ks_statistic":0.02926192,
+    "verdict_reference":"partially reproduced",
+    "verdict_median":"partially reproduced"
+  },
+  {
+    "n":600,
+    "paper_figure_ks":0.027,
+    "ks_statistic":0.03953338,
+    "median_ks_statistic":0.02805427,
+    "verdict_reference":"partially reproduced",
+    "verdict_median":"reproduced"
+  },
+  {
+    "n":800,
+    "paper_figure_ks":0.027,
+    "ks_statistic":0.02850967,
+    "median_ks_statistic":0.02822565,
+    "verdict_reference":"reproduced",
+    "verdict_median":"reproduced"
+  },
+  {
+    "n":1000,
+    "paper_figure_ks":0.025,
+    "ks_statistic":0.02119524,
+    "median_ks_statistic":0.02658286,
+    "verdict_reference":"partially reproduced",
+    "verdict_median":"reproduced"
+  }
+]

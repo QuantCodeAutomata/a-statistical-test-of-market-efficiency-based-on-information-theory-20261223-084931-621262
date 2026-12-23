@@ -1,0 +1,5 @@
+q,grid_points,share_exact_below_bound,max_exact_over_bound,min_exact_over_bound,share_below_bound_of_next_q,decay_exponent_fitted,decay_exponent_equation_10
+2,951,1,0.000696303,0.000323701,1,-1.75,-1.75
+3,951,1,0.000112535,6.71512e-05,1,-1.83333,-1.83333
+4,951,1,2.97976e-05,2.01444e-05,1,-1.875,-1.875
+5,951,1,1.06324e-05,7.74694e-06,,-1.9,-1.9

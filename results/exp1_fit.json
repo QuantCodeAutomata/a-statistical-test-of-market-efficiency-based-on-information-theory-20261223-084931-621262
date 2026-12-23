@@ -1,0 +1,22 @@
+[
+  {
+    "L":1,
+    "n":100,
+    "trajectories":1000,
+    "min_information":0.0,
+    "mean_minus_asymptotic_in_std_errors":-1.04123395,
+    "ks_statistic":0.03810458,
+    "ks_p_value":0.1068184,
+    "asymptotic_density_at_mode":69.31471806
+  },
+  {
+    "L":2,
+    "n":4000,
+    "trajectories":1000,
+    "min_information":0.00000325,
+    "mean_minus_asymptotic_in_std_errors":-0.90099648,
+    "ks_statistic":0.02326352,
+    "ks_p_value":0.64258125,
+    "asymptotic_density_at_mode":1019.97838974
+  }
+]

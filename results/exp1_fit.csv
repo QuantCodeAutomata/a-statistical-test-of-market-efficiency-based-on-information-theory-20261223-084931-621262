@@ -1,0 +1,3 @@
+L,n,trajectories,min_information,mean_minus_asymptotic_in_std_errors,ks_statistic,ks_p_value,asymptotic_density_at_mode
+1,100,1000,0,-1.04123,0.0381046,0.106818,69.3147
+2,4000,1000,3.24933e-06,-0.900996,0.0232635,0.642581,1019.98

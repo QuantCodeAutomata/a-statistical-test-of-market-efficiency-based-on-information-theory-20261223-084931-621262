@@ -1,0 +1,13 @@
+n,paper_figure_ks,ks_statistic,median_ks_statistic,verdict_reference,verdict_median
+10,0.099,0.140481,0.143481,partially reproduced,partially reproduced
+20,0.084,0.104189,0.0928414,partially reproduced,partially reproduced
+50,0.07,0.0582218,0.0539384,partially reproduced,partially reproduced
+80,0.054,0.0489162,0.0445135,reproduced,partially reproduced
+100,0.041,0.0490991,0.0390991,partially reproduced,reproduced
+150,0.035,0.0331158,0.0342743,reproduced,reproduced
+200,0.03,0.0398871,0.0334606,partially reproduced,partially reproduced
+300,0.026,0.0268411,0.0282677,reproduced,reproduced
+400,0.025,0.0355958,0.0292619,partially reproduced,partially reproduced
+600,0.027,0.0395334,0.0280543,partially reproduced,reproduced
+800,0.027,0.0285097,0.0282257,reproduced,reproduced
+1000,0.025,0.0211952,0.0265829,partially reproduced,reproduced

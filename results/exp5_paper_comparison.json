@@ -1,0 +1,164 @@
+[
+  {
+    "asset":"CAC 40",
+    "symbol":"^FCHI",
+    "window_returns":100,
+    "confidence_pct":95.0,
+    "rejection_pct":60.12658228,
+    "paper_rejection_pct":60.8,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"CAC 40",
+    "symbol":"^FCHI",
+    "window_returns":100,
+    "confidence_pct":99.0,
+    "rejection_pct":32.27848101,
+    "paper_rejection_pct":31.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"CAC 40",
+    "symbol":"^FCHI",
+    "window_returns":100,
+    "confidence_pct":99.9,
+    "rejection_pct":4.43037975,
+    "paper_rejection_pct":4.4,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"CAC 40",
+    "symbol":"^FCHI",
+    "window_returns":101,
+    "confidence_pct":95.0,
+    "rejection_pct":63.69426752,
+    "paper_rejection_pct":60.8,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"CAC 40",
+    "symbol":"^FCHI",
+    "window_returns":101,
+    "confidence_pct":99.0,
+    "rejection_pct":33.12101911,
+    "paper_rejection_pct":31.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"CAC 40",
+    "symbol":"^FCHI",
+    "window_returns":101,
+    "confidence_pct":99.9,
+    "rejection_pct":3.18471338,
+    "paper_rejection_pct":4.4,
+    "verdict":"partially reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"^RUT",
+    "window_returns":100,
+    "confidence_pct":95.0,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"^RUT",
+    "window_returns":100,
+    "confidence_pct":99.0,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"^RUT",
+    "window_returns":100,
+    "confidence_pct":99.9,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"^RUT",
+    "window_returns":101,
+    "confidence_pct":95.0,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"^RUT",
+    "window_returns":101,
+    "confidence_pct":99.0,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"^RUT",
+    "window_returns":101,
+    "confidence_pct":99.9,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Perficient",
+    "symbol":"PRFT",
+    "window_returns":100,
+    "confidence_pct":95.0,
+    "rejection_pct":55.92105263,
+    "paper_rejection_pct":57.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Perficient",
+    "symbol":"PRFT",
+    "window_returns":100,
+    "confidence_pct":99.0,
+    "rejection_pct":14.47368421,
+    "paper_rejection_pct":15.2,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Perficient",
+    "symbol":"PRFT",
+    "window_returns":101,
+    "confidence_pct":95.0,
+    "rejection_pct":58.94039735,
+    "paper_rejection_pct":57.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Perficient",
+    "symbol":"PRFT",
+    "window_returns":101,
+    "confidence_pct":99.0,
+    "rejection_pct":11.25827815,
+    "paper_rejection_pct":15.2,
+    "verdict":"partially reproduced"
+  },
+  {
+    "asset":"BTC\/USD",
+    "symbol":"X:BTCUSD",
+    "window_returns":100,
+    "confidence_pct":95.0,
+    "rejection_pct":1.88679245,
+    "paper_rejection_pct":4.2,
+    "verdict":"not reproduced"
+  },
+  {
+    "asset":"BTC\/USD",
+    "symbol":"X:BTCUSD",
+    "window_returns":101,
+    "confidence_pct":95.0,
+    "rejection_pct":1.51515152,
+    "paper_rejection_pct":4.2,
+    "verdict":"not reproduced"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "asset":"Russell 2000",
+    "symbol":"IWM",
+    "window_returns":100,
+    "confidence_pct":95.0,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"IWM",
+    "window_returns":100,
+    "confidence_pct":99.0,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"IWM",
+    "window_returns":100,
+    "confidence_pct":99.9,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"IWM",
+    "window_returns":101,
+    "confidence_pct":95.0,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"IWM",
+    "window_returns":101,
+    "confidence_pct":99.0,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"Russell 2000",
+    "symbol":"IWM",
+    "window_returns":101,
+    "confidence_pct":99.9,
+    "rejection_pct":0.0,
+    "paper_rejection_pct":0.0,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"BTC\/USD",
+    "symbol":"BTC-USD",
+    "window_returns":100,
+    "confidence_pct":95.0,
+    "rejection_pct":4.1509434,
+    "paper_rejection_pct":4.2,
+    "verdict":"reproduced"
+  },
+  {
+    "asset":"BTC\/USD",
+    "symbol":"BTC-USD",
+    "window_returns":101,
+    "confidence_pct":95.0,
+    "rejection_pct":3.78787879,
+    "paper_rejection_pct":4.2,
+    "verdict":"reproduced"
+  }
+]

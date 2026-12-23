@@ -1,0 +1,5 @@
+asset,symbol,data_source,window_returns,n_bars,first_bar_date,last_bar_date,zero_returns,first_estimate,paper_first_estimate,n_dates,mean_information,median_p_value,reject_pct_95,reject_pct_99,reject_pct_99.9
+Russell 2000,IWM,massive,100,252,2021-01-04,2021-12-31,0,2021-05-27,2021-05-27,152,0.00656687,0.645015,0,0,0
+Russell 2000,IWM,massive,101,252,2021-01-04,2021-12-31,0,2021-05-28,2021-05-27,151,0.00650819,0.622347,0,0,0
+BTC/USD,BTC-USD,yahoo,100,365,2021-01-01,2021-12-31,0,2021-04-11,2021-04-11,265,0.0175897,0.379612,4.15094,0,0
+BTC/USD,BTC-USD,yahoo,101,365,2021-01-01,2021-12-31,0,2021-04-12,2021-04-11,264,0.0174781,0.366547,3.78788,0,0

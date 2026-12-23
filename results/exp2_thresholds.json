@@ -1,0 +1,32 @@
+[
+  {
+    "p_value":"5%",
+    "critical_distance":0.0427765,
+    "paper_figure_line":0.038,
+    "p_value_of_paper_line":0.10853982,
+    "verdict_line":"partially reproduced",
+    "not_rejected_from_n_reference":150,
+    "not_rejected_from_n_median":100,
+    "not_rejected_from_n_paper_line":150
+  },
+  {
+    "p_value":"1%",
+    "critical_distance":0.05129419,
+    "paper_figure_line":0.044,
+    "p_value_of_paper_line":0.0403964,
+    "verdict_line":"partially reproduced",
+    "not_rejected_from_n_reference":60,
+    "not_rejected_from_n_median":60,
+    "not_rejected_from_n_paper_line":100
+  },
+  {
+    "p_value":"0.1%",
+    "critical_distance":0.06146222,
+    "paper_figure_line":0.049,
+    "p_value_of_paper_line":0.01587456,
+    "verdict_line":"partially reproduced",
+    "not_rejected_from_n_reference":50,
+    "not_rejected_from_n_median":50,
+    "not_rejected_from_n_paper_line":60
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "period":"June",
+    "mean_information_CAC 40":0.08264416,
+    "mean_information_Perficient":0.04374243,
+    "higher":"CAC 40",
+    "paper_higher":"CAC 40"
+  },
+  {
+    "period":"late October",
+    "mean_information_CAC 40":0.04203675,
+    "mean_information_Perficient":0.0646865,
+    "higher":"Perficient",
+    "paper_higher":"Perficient"
+  }
+]

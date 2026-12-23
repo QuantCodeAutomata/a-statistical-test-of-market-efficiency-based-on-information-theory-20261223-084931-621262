@@ -1,0 +1,9 @@
+asset,symbol,window_returns,confidence_pct,rejection_pct,paper_rejection_pct,verdict
+Russell 2000,IWM,100,95,0,0,reproduced
+Russell 2000,IWM,100,99,0,0,reproduced
+Russell 2000,IWM,100,99.9,0,0,reproduced
+Russell 2000,IWM,101,95,0,0,reproduced
+Russell 2000,IWM,101,99,0,0,reproduced
+Russell 2000,IWM,101,99.9,0,0,reproduced
+BTC/USD,BTC-USD,100,95,4.15094,4.2,reproduced
+BTC/USD,BTC-USD,101,95,3.78788,4.2,reproduced

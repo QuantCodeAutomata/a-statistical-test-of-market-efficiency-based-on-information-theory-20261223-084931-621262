@@ -1,0 +1,19 @@
+asset,symbol,window_returns,confidence_pct,rejection_pct,paper_rejection_pct,verdict
+CAC 40,^FCHI,100,95,60.1266,60.8,reproduced
+CAC 40,^FCHI,100,99,32.2785,31,reproduced
+CAC 40,^FCHI,100,99.9,4.43038,4.4,reproduced
+CAC 40,^FCHI,101,95,63.6943,60.8,reproduced
+CAC 40,^FCHI,101,99,33.121,31,reproduced
+CAC 40,^FCHI,101,99.9,3.18471,4.4,partially reproduced
+Russell 2000,^RUT,100,95,0,0,reproduced
+Russell 2000,^RUT,100,99,0,0,reproduced
+Russell 2000,^RUT,100,99.9,0,0,reproduced
+Russell 2000,^RUT,101,95,0,0,reproduced
+Russell 2000,^RUT,101,99,0,0,reproduced
+Russell 2000,^RUT,101,99.9,0,0,reproduced
+Perficient,PRFT,100,95,55.9211,57,reproduced
+Perficient,PRFT,100,99,14.4737,15.2,reproduced
+Perficient,PRFT,101,95,58.9404,57,reproduced
+Perficient,PRFT,101,99,11.2583,15.2,partially reproduced
+BTC/USD,X:BTCUSD,100,95,1.88679,4.2,not reproduced
+BTC/USD,X:BTCUSD,101,95,1.51515,4.2,not reproduced
